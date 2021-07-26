@@ -1,4 +1,4 @@
-![PhysBox](https://github.com/SymmetricInDesign/PhysBox/wireframe.png "PhysBox")
+![PhysBox](https://github.com/SymmetricInDesign/PhysBox/blob/main/wireframe.png "PhysBox")
 
 wireframe.png
 
