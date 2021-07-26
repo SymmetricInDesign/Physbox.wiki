@@ -1,4 +1,6 @@
-![PhysBox](https://github.com/SymmetricInDesign/PhysBox/blob/main/Screenshot%202021-07-16%20093612.png "PhysBox")
+![PhysBox](https://github.com/SymmetricInDesign/PhysBox/wireframe.png "PhysBox")
+
+wireframe.png
 
 # Background
 
