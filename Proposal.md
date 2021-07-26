@@ -11,5 +11,15 @@ PhysBox is a newtonian physics sandbox with which users can create objects which
 * Bonus - Users can manipulate the timescale
 * Bonus - Various different tabs with different types of simulations. I will be starting with an earth ground simulation, but this can be expanded to simulate movement on the moon and other bodies or interstellar space, or to simulate galactic-scale interactions with basic versions of black holes, etc.
 
+# Development Timeline
+* **Monday** - Finish project setup, get familiar with paper.js and/or vanilla canvas. Put HTML/CSS skeleton in place.
+* **Tuesday** - Implement basic functionality. Be able to create simple objects and assign their properties. Implement earth gravity force and resulting motion.
+* **Wednesday** - Implement electromagnetic force and (if time allows) friction. Make sure distance scales are working properly. Be able to turn off gravity to isolate this force.
+* **Thursday** - Finalize interface styling. make things look good. Write documentation and on-page instructions.
+* **Friday** - Final deployment
+
+* **BONUS** - Add elasticity property to facilitate more realistic collisions
+* **BONUS** - Add elasticity property to facilitate more realistic collisions
+
 # Technologies
 * paper.js
