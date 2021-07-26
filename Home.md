@@ -1,1 +1,1 @@
-Welcome to the Physbox wiki!
+[Proposal](https://github.com/SymmetricInDesign/Physbox/wiki/Proposal)
