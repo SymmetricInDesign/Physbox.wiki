@@ -21,7 +21,7 @@ PhysBox is a newtonian physics sandbox with which users can create objects which
 * **BONUS** - Add timescale support
 * **BONUS** - Add elasticity property to facilitate more realistic collisions.
 * **BONUS** - Add different simulation settings and/or types. Moon vs. Earth, interstellar space, etc. 
-* **BONUS** - Add electric and magnetic field support, possibly implement full electric currents to generate magnetic fields.
+* **BONUS** - Add full electric and magnetic field support, possibly implement full electric currents to generate magnetic fields.
 
 # Technologies
 * paper.js - Used to render, manipulate, and remove objects on the html canvas. Can be used to draw vector graphics if needed
